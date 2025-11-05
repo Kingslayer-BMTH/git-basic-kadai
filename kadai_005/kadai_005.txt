@@ -1,0 +1,28 @@
+PS C:\Users\monst\OneDrive\デスクトップ\kadai> mkdir git_challenge
+
+
+    ディレクトリ: C:\Users\monst\OneDrive\デスクトップ\kadai     
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        2025/11/05     13:03                git_challenge  
+
+
+
+PS C:\Users\monst\OneDrive\デスクトップ\kadai> cd C:\Users\monst\OneDrive\デスクトップ\kadai\git_challenge
+PS C:\Users\monst\OneDrive\デスクトップ\kadai\git_challenge> git init
+Initialized empty Git repository in C:/Users/monst/OneDrive/デス クトップ/kadai/git_challenge/.git/
+PS C:\Users\monst\OneDrive\デスクトップ\kadai\git_challenge> git add C:\Users\monst\OneDrive\デスクトップ\kadai\git_challenge\hello_world.txt
+PS C:\Users\monst\OneDrive\デスクトップ\kadai\git_challenge> git commit -m "hello_world.txtを追加"                                
+[master (root-commit) 7549426] hello_world.txtを追加
+ 1 file changed, 1 insertion(+)
+ create mode 100644 hello_world.txt
+PS C:\Users\monst\OneDrive\デスクトップ\kadai\git_challenge> git add C:\Users\monst\OneDrive\デスクトップ\kadai\git_challenge\hello_world.txt
+PS C:\Users\monst\OneDrive\デスクトップ\kadai\git_challenge> git commit -m "日本語訳を追記"                                       
+[master 29a89af] 日本語訳を追記
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+PS C:\Users\monst\OneDrive\デスクトップ\kadai\git_challenge> git log --oneline                                                    
+>> 
+29a89af (HEAD -> master) 日本語訳を追記
+7549426 hello_world.txtを追加
